@@ -27,7 +27,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 2. Copiar la carpeta (`ru-es-acentos` o `ru-ru`) dentro de la carpeta **`dicts`** de la memoria del Boox.
 3. Activar el diccionario en los ajustes de diccionarios. Si había una versión anterior, borrar antes la carpeta vieja.
 
-Son grandes (≈240 MB y ≈370 MB descomprimidos).
+Ocupan ≈190 MB y ≈255 MB descomprimidos (el texto va comprimido en `.dict.dz`).
 
 ## Fuentes y licencia
 
