@@ -1,0 +1,44 @@
+# Diccionarios rusos para lectores electrónicos (StarDict)
+
+Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deberían funcionar también en GoldenDict y otros lectores compatibles con StarDict.
+
+| Archivo | Contenido |
+|---|---|
+| [`diccionarios/ru-es-acentos.zip`](diccionarios/ru-es-acentos.zip) | **Ruso → español.** ~105.000 palabras. |
+| [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso. |
+
+### Qué encuentran
+
+- **Formas declinadas y conjugadas**: книгу → книга, славился → славиться.
+- **Palabras con acento marcado**, como en los libros para estudiantes: кни́гу, сде́лал.
+- Cada entrada empieza con la palabra **acentuada** y su pronunciación en **AFI**: молоко́ [məɫɐˈko].
+
+### Ruso → español
+
+- Traducciones por acepción, tipo de palabra (sustantivo, verbo, predicativo…).
+- Tabla de **declinación / conjugación** al final de la entrada.
+- Verbos: **aspecto** y su **pareja** (делать → сделать).
+- Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
+- Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; *"solo en inglés"* como último recurso.
+
+### Instalar en un Onyx Boox
+
+1. Descomprimir el zip.
+2. Copiar la carpeta (`ru-es-acentos` o `ru-ru`) dentro de la carpeta **`dicts`** de la memoria del Boox.
+3. Activar el diccionario en los ajustes de diccionarios. Si había una versión anterior, borrar antes la carpeta vieja.
+
+Son grandes (≈240 MB y ≈370 MB descomprimidos).
+
+## Fuentes y licencia
+
+- [FreeDict](https://freedict.org/) / [WikDict](https://www.wikdict.com/) ru-es.
+- [Wiktionary](https://www.wiktionary.org/) en ruso, español e inglés, vía [kaikki.org / wiktextract](https://kaikki.org/).
+- Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
+
+Licencia: **[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)** (ver `COPYING` dentro de cada diccionario). Puedes copiarlos, compartirlos y modificarlos citando las fuentes y manteniendo la misma licencia.
+
+---
+
+**English:** Russian–Spanish and Russian (monolingual) StarDict dictionaries for e-readers, with inflected and stress-marked forms, IPA, aspect pairs. Unzip into the `dicts` folder. Built from FreeDict/WikDict, Wiktionary (via kaikki.org) and pymorphy3. CC BY-SA 3.0.
+
+**Русский:** Словари StarDict «русский–испанский» и толковый русский (по Викисловарю) для электронных книг: находят словоформы и слова с ударением, дают МФА и видовые пары глаголов. Распакуйте в папку `dicts`. Лицензия CC BY-SA 3.0.
