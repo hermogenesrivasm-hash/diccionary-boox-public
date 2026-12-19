@@ -19,7 +19,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - Tabla de **declinación / conjugación** al final de la entrada.
 - Verbos: **aspecto** y su **pareja** (делать → сделать).
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
-- Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; *"solo en inglés"* como último recurso.
+- Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*, con Argos Translate) junto al inglés original.
 
 ### Instalar en un Onyx Boox
 
