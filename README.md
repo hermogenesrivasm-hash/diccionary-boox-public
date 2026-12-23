@@ -5,6 +5,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 | Archivo | Contenido |
 |---|---|
 | [`diccionarios/ru-es-acentos.zip`](diccionarios/ru-es-acentos.zip) | **Ruso → español.** ~105.000 palabras. |
+| [`diccionarios/es-ru-acentos.zip`](diccionarios/es-ru-acentos.zip) | **Español → ruso.** ~75.000 palabras, con el ruso acentuado. |
 | [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso, **sinónimos y antónimos** por acepción. |
 
 ### Qué encuentran
@@ -22,18 +23,25 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
 - Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*, con Argos Translate) junto al inglés original.
 
+### Español → ruso
+
+- Traducciones agrupadas por acepción, con la acepción en español: *banco — 1. (institución) банк m. 2. (asiento largo) скаме́йка f.*
+- Ruso **acentuado**, con el **género** de los sustantivos (m., f., n.) y el **aspecto y la pareja** de los verbos: *hacer — де́лать impf. (pf. сде́лать)*.
+- Encuentra las **formas conjugadas** y los **pronombres pegados**: hice → hacer, cantábamos → cantar, dámelo → dar.
+
 ### Instalar en un Onyx Boox
 
 1. Descomprimir el zip.
-2. Copiar la carpeta (`ru-es-acentos` o `ru-ru`) dentro de la carpeta **`dicts`** de la memoria del Boox.
+2. Copiar la carpeta (`ru-es-acentos`, `es-ru-acentos` o `ru-ru`) dentro de la carpeta **`dicts`** de la memoria del Boox.
 3. Activar el diccionario en los ajustes de diccionarios. Si había una versión anterior, borrar antes la carpeta vieja.
 
-Ocupan ≈190 MB y ≈255 MB descomprimidos (el texto va comprimido en `.dict.dz`).
+Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru) y ≈255 MB (ru-ru) descomprimidos (el texto va comprimido en `.dict.dz`).
 
 ## Fuentes y licencia
 
 - [FreeDict](https://freedict.org/) / [WikDict](https://www.wikdict.com/) ru-es.
 - [Wiktionary](https://www.wiktionary.org/) en ruso, español e inglés, vía [kaikki.org / wiktextract](https://kaikki.org/).
+- Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
 - Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
 
 Licencia: **[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)** (ver `COPYING` dentro de cada diccionario). Puedes copiarlos, compartirlos y modificarlos citando las fuentes y manteniendo la misma licencia.
