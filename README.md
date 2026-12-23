@@ -25,8 +25,8 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 
 ### Español → ruso
 
-- Traducciones agrupadas por acepción, con la acepción en español: *banco — 1. (institución) банк m. 2. (asiento largo) скаме́йка f.*
-- Ruso **acentuado**, con el **género** de los sustantivos (m., f., n.) y el **aspecto y la pareja** de los verbos: *hacer — де́лать impf. (pf. сде́лать)*.
+- Traducciones agrupadas por acepción, con la acepción en español: *banco — 1. (institución) банк м. 2. (asiento largo) скаме́йка ж.*
+- Ruso **acentuado**, con el **género** de los sustantivos (м., ж., ср.) y el **aspecto y la pareja** de los verbos: *hacer — де́лать несов. (сов. сде́лать)*.
 - Encuentra las **formas conjugadas** y los **pronombres pegados**: hice → hacer, cantábamos → cantar, dámelo → dar.
 
 ### Instalar en un Onyx Boox
