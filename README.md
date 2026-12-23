@@ -17,7 +17,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 ### Ruso → español
 
 - Traducciones por acepción, tipo de palabra (sustantivo, verbo, predicativo…).
-- Tabla de **declinación / conjugación** al final de la entrada.
+- Tabla de **declinación / conjugación** al final de la entrada, con acento (ру́ки · руки́).
 - Verbos: **aspecto** y su **pareja** (делать → сделать).
 - **Sinónimos y antónimos** rusos con su traducción: *Sin.: тусклый (tenue), неяркий (apagado) · Ant.: яркий (brillante)*.
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
