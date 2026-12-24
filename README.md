@@ -42,6 +42,7 @@ Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru) y ≈255 MB (ru-ru) descomprimidos (e
 - [FreeDict](https://freedict.org/) / [WikDict](https://www.wikdict.com/) ru-es.
 - [Wiktionary](https://www.wiktionary.org/) en ruso, español e inglés, vía [kaikki.org / wiktextract](https://kaikki.org/).
 - Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
+- Acentos también de [OpenRussian.org](https://en.openrussian.org/dictionary) (CC BY-SA 4.0, vía github.com/Badestrand/russian-dictionary) y [Koziev/NLP_Datasets](https://github.com/Koziev/NLP_Datasets) (CC0).
 - Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
 
 Licencia: **[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)** (ver `COPYING` dentro de cada diccionario). Puedes copiarlos, compartirlos y modificarlos citando las fuentes y manteniendo la misma licencia.
