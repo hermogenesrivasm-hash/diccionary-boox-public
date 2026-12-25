@@ -34,7 +34,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 
 - Base: el **Wikcionario** en español, con pronunciación, sinónimos y antónimos.
 - Completado con el *Diccionario de la lengua española* de **José Alemany y Bolufer** (1917, dominio público): ~9.300 palabras que el Wikcionario no tiene y ~12.000 acepciones que le faltan, marcadas *Alemany (1917)*. Solo se han incluido las acepciones que siguen vigentes, sin las antiguas, y con el texto escaneado corregido.
-- Encuentra las formas conjugadas y los pronombres pegados (cabrahigando → cabrahigar, dímelo → decir), femeninos y plurales.
+- Encuentra las formas conjugadas, con pronombres pegados y voseo (haciéndole → hacer, cantás → cantar, tumultuaban → tumultuar), femeninos y plurales.
 
 ### Instalar en un Onyx Boox
 
@@ -51,6 +51,7 @@ Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru), ≈255 MB (ru-ru) y ≈115 MB (es-es
 - Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
 - Acentos también de [OpenRussian.org](https://en.openrussian.org/dictionary) (CC BY-SA 4.0, vía github.com/Badestrand/russian-dictionary) y [Koziev/NLP_Datasets](https://github.com/Koziev/NLP_Datasets) (CC0).
 - José Alemany y Bolufer, *Diccionario de la lengua española* (Sopeña, 1917; dominio público), texto del [Internet Archive](https://archive.org/details/diccionariodelal00alemuoft).
+- Conjugaciones españolas: [Wiktionary en inglés](https://en.wiktionary.org/) (vía kaikki.org) y [verbecc](https://github.com/bretttolbert/verbecc) (LGPL), comprobadas con el corrector [RLA-ES](https://github.com/sbosio/rla-es).
 - Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
 
 No incluyen texto del diccionario de la Real Academia Española.
