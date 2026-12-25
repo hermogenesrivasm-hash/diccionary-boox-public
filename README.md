@@ -7,6 +7,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 | [`diccionarios/ru-es-acentos.zip`](diccionarios/ru-es-acentos.zip) | **Ruso → español.** ~105.000 palabras. |
 | [`diccionarios/es-ru-acentos.zip`](diccionarios/es-ru-acentos.zip) | **Español → ruso.** ~78.000 palabras, con el ruso acentuado y sinónimos españoles. |
 | [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso, **sinónimos y antónimos** por acepción. |
+| [`diccionarios/es-es-libre.zip`](diccionarios/es-es-libre.zip) | **Español → español, libre.** ~89.000 artículos: Wikcionario y el diccionario de **Alemany (1917)**, con formas conjugadas y sinónimos. |
 
 ### Qué encuentran
 
@@ -29,13 +30,19 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - Ruso **acentuado**, con el **género** de los sustantivos (м., ж., ср.) y el **aspecto y la pareja** de los verbos: *hacer — де́лать несов. (сов. сде́лать)*.
 - Encuentra las **formas conjugadas** y los **pronombres pegados**: hice → hacer, cantábamos → cantar, dámelo → dar.
 
+### Español libre
+
+- Base: el **Wikcionario** en español, con pronunciación, sinónimos y antónimos.
+- Completado con el *Diccionario de la lengua española* de **José Alemany y Bolufer** (1917, dominio público): ~9.300 palabras que el Wikcionario no tiene y ~12.000 acepciones que le faltan, marcadas *Alemany (1917)*. Solo se han incluido las acepciones que siguen vigentes, sin las antiguas, y con el texto escaneado corregido.
+- Encuentra las formas conjugadas y los pronombres pegados (cabrahigando → cabrahigar, dímelo → decir), femeninos y plurales.
+
 ### Instalar en un Onyx Boox
 
 1. Descomprimir el zip.
-2. Copiar la carpeta (`ru-es-acentos`, `es-ru-acentos` o `ru-ru`) dentro de la carpeta **`dicts`** de la memoria del Boox.
+2. Copiar la carpeta (`ru-es-acentos`, `es-ru-acentos`, `ru-ru` o `es-es-libre`) dentro de la carpeta **`dicts`** de la memoria del Boox.
 3. Activar el diccionario en los ajustes de diccionarios. Si había una versión anterior, borrar antes la carpeta vieja.
 
-Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru) y ≈255 MB (ru-ru) descomprimidos (el texto va comprimido en `.dict.dz`).
+Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru), ≈255 MB (ru-ru) y ≈115 MB (es-es-libre) descomprimidos (el texto va comprimido en `.dict.dz`).
 
 ## Fuentes y licencia
 
@@ -43,12 +50,15 @@ Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru) y ≈255 MB (ru-ru) descomprimidos (e
 - [Wiktionary](https://www.wiktionary.org/) en ruso, español e inglés, vía [kaikki.org / wiktextract](https://kaikki.org/).
 - Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
 - Acentos también de [OpenRussian.org](https://en.openrussian.org/dictionary) (CC BY-SA 4.0, vía github.com/Badestrand/russian-dictionary) y [Koziev/NLP_Datasets](https://github.com/Koziev/NLP_Datasets) (CC0).
+- José Alemany y Bolufer, *Diccionario de la lengua española* (Sopeña, 1917; dominio público), texto del [Internet Archive](https://archive.org/details/diccionariodelal00alemuoft).
 - Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
+
+No incluyen texto del diccionario de la Real Academia Española.
 
 Licencia: **[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)** (ver `COPYING` dentro de cada diccionario). Puedes copiarlos, compartirlos y modificarlos citando las fuentes y manteniendo la misma licencia.
 
 ---
 
-**English:** Russian–Spanish and Russian (monolingual) StarDict dictionaries for e-readers, with inflected and stress-marked forms, IPA, aspect pairs. Unzip into the `dicts` folder. Built from FreeDict/WikDict, Wiktionary (via kaikki.org) and pymorphy3. CC BY-SA 3.0.
+**English:** Russian–Spanish, Spanish–Russian, Russian (monolingual) and free Spanish (Wiktionary + Alemany 1917, public domain) StarDict dictionaries for e-readers, with inflected and stress-marked forms, IPA, aspect pairs. Unzip into the `dicts` folder. Built from FreeDict/WikDict, Wiktionary (via kaikki.org) and pymorphy3. CC BY-SA 3.0.
 
 **Русский:** Словари StarDict «русский–испанский» и толковый русский (по Викисловарю) для электронных книг: находят словоформы и слова с ударением, дают МФА и видовые пары глаголов. Распакуйте в папку `dicts`. Лицензия CC BY-SA 3.0.
