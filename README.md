@@ -52,6 +52,7 @@ Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru), ≈255 MB (ru-ru) y ≈115 MB (es-es
 - Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
 - Acentos también de [OpenRussian.org](https://en.openrussian.org/dictionary) (CC BY-SA 4.0, vía github.com/Badestrand/russian-dictionary) y [Koziev/NLP_Datasets](https://github.com/Koziev/NLP_Datasets) (CC0).
 - José Alemany y Bolufer, *Diccionario de la lengua española* (Sopeña, 1917; dominio público), texto del [Internet Archive](https://archive.org/details/diccionariodelal00alemuoft).
+- Orden de los sinónimos españoles: [WordNet español](https://github.com/omwn/omw-data) (Multilingual Central Repository, CC BY 3.0) y el tesauro de LibreOffice.
 - Conjugaciones españolas: [Wiktionary en inglés](https://en.wiktionary.org/) (vía kaikki.org) y [verbecc](https://github.com/bretttolbert/verbecc) (LGPL), comprobadas con el corrector [RLA-ES](https://github.com/sbosio/rla-es).
 - Formas rusas: [pymorphy3](https://github.com/no-plagiarism/pymorphy3) con el diccionario [OpenCorpora](https://opencorpora.org/).
 
