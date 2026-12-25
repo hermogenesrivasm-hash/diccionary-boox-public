@@ -7,7 +7,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 | [`diccionarios/ru-es-acentos.zip`](diccionarios/ru-es-acentos.zip) | **Ruso → español.** ~105.000 palabras. |
 | [`diccionarios/es-ru-acentos.zip`](diccionarios/es-ru-acentos.zip) | **Español → ruso.** ~78.000 palabras, con el ruso acentuado y sinónimos españoles. |
 | [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso, **sinónimos y antónimos** por acepción. |
-| [`diccionarios/es-es-libre.zip`](diccionarios/es-es-libre.zip) | **Español → español, libre.** ~89.000 artículos: Wikcionario y el diccionario de **Alemany (1917)**, con formas conjugadas y sinónimos. |
+| [`diccionarios/es-es-libre.zip`](diccionarios/es-es-libre.zip) | **Español → español, libre.** ~96.000 artículos: Wikcionario y el diccionario de **Alemany (1917)**, con formas conjugadas y sinónimos. |
 
 ### Qué encuentran
 
@@ -34,6 +34,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 
 - Base: el **Wikcionario** en español, con pronunciación, sinónimos y antónimos.
 - Completado con el *Diccionario de la lengua española* de **José Alemany y Bolufer** (1917, dominio público): ~9.300 palabras que el Wikcionario no tiene y ~12.000 acepciones que le faltan, marcadas *Alemany (1917)*. Solo se han incluido las acepciones que siguen vigentes, sin las antiguas, y con el texto escaneado corregido.
+- ~6.900 palabras más del Wiktionary en inglés, con la definición traducida automáticamente y el inglés original al lado, marcadas *trad. automática*.
 - Encuentra las formas conjugadas, con pronombres pegados y voseo (haciéndole → hacer, cantás → cantar, tumultuaban → tumultuar), femeninos y plurales.
 
 ### Instalar en un Onyx Boox
