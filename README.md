@@ -6,7 +6,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 |---|---|
 | [`diccionarios/ru-es-acentos.zip`](diccionarios/ru-es-acentos.zip) | **Ruso → español.** ~105.000 palabras. |
 | [`diccionarios/es-ru-acentos.zip`](diccionarios/es-ru-acentos.zip) | **Español → ruso.** ~78.000 palabras, con el ruso acentuado y sinónimos españoles. |
-| [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso, **sinónimos y antónimos** por acepción. |
+| [`diccionarios/ru-ru.zip`](diccionarios/ru-ru.zip) | **Ruso → ruso** (Викисловарь). ~380.000 artículos con ejemplos de uso, **sinónimos y antónimos** por acepción, y ~1.800 **siglas** (МГУ, СССР, США) con su significado. |
 | [`diccionarios/es-es-libre.zip`](diccionarios/es-es-libre.zip) | **Español → español, libre.** ~96.000 artículos: Wikcionario y el diccionario de **Alemany (1917)**, con formas conjugadas y sinónimos. |
 
 ### Qué encuentran
