@@ -19,7 +19,8 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 
 - Traducciones por acepción, tipo de palabra (sustantivo, verbo, predicativo…).
 - Tabla de **declinación / conjugación** al final de la entrada, con acento (ру́ки · руки́).
-- Verbos: **aspecto** y su **pareja** (делать → сделать).
+- Verbos: **aspecto** y su **pareja** (делать → сделать), y el **régimen** de unos 460 verbos frecuentes: *Régimen: помога́ть + dat.*, *ду́мать о + prep.*
+- **Ejemplos** de [Tatoeba](https://tatoeba.org) (frases de hablantes nativos), uno por acepción y hasta 4 por artículo: *лук — Лук без стрел — бесполезная вещь. — Un arco es inútil sin las flechas.*
 - **Sinónimos y antónimos** rusos con su traducción: *Sin.: тусклый (tenue), неяркий (apagado) · Ant.: яркий (brillante)*.
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
 - Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*, con Argos Translate) junto al inglés original.
@@ -29,6 +30,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - Traducciones agrupadas por acepción, con la acepción en español: *banco — 1. (institución) банк м. 2. (asiento largo) скаме́йка ж.*
 - Ruso **acentuado**, con el **género** de los sustantivos (м., ж., ср.) y el **aspecto y la pareja** de los verbos: *hacer — де́лать несов. (сов. сде́лать)*.
 - Encuentra las **formas conjugadas** y los **pronombres pegados**: hice → hacer, cantábamos → cantar, dámelo → dar.
+- **Régimen** de los verbos rusos (*ayudar — помога́ть + dat.*) y **ejemplos** de Tatoeba por acepción.
 
 ### Español libre
 
@@ -50,6 +52,7 @@ Ocupan ≈190 MB (ru-es), ≈47 MB (es-ru), ≈255 MB (ru-ru) y ≈115 MB (es-es
 - [FreeDict](https://freedict.org/) / [WikDict](https://www.wikdict.com/) ru-es.
 - [Wiktionary](https://www.wiktionary.org/) en ruso, español e inglés, vía [kaikki.org / wiktextract](https://kaikki.org/).
 - Formas españolas: Wikcionario y [reader.dict](https://www.reader-dict.com/) (también del Wikcionario).
+- Ejemplos: frases de [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR). Régimen de los verbos: lista propia, comprobada con esas frases.
 - Acentos también de [OpenRussian.org](https://en.openrussian.org/dictionary) (CC BY-SA 4.0, vía github.com/Badestrand/russian-dictionary) y [Koziev/NLP_Datasets](https://github.com/Koziev/NLP_Datasets) (CC0).
 - José Alemany y Bolufer, *Diccionario de la lengua española* (Sopeña, 1917; dominio público), texto del [Internet Archive](https://archive.org/details/diccionariodelal00alemuoft).
 - Orden de los sinónimos españoles: [WordNet español](https://github.com/omwn/omw-data) (Multilingual Central Repository, CC BY 3.0) y el tesauro de LibreOffice.
@@ -62,6 +65,6 @@ Licencia: **[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)** (v
 
 ---
 
-**English:** Russian–Spanish, Spanish–Russian, Russian (monolingual) and free Spanish (Wiktionary + Alemany 1917, public domain) StarDict dictionaries for e-readers, with inflected and stress-marked forms, IPA, aspect pairs. Unzip into the `dicts` folder. Built from FreeDict/WikDict, Wiktionary (via kaikki.org) and pymorphy3. CC BY-SA 3.0.
+**English:** Russian–Spanish, Spanish–Russian, Russian (monolingual) and free Spanish (Wiktionary + Alemany 1917, public domain) StarDict dictionaries for e-readers, with inflected and stress-marked forms, IPA, aspect pairs, verb government and Tatoeba examples (CC BY 2.0 FR). Unzip into the `dicts` folder. Built from FreeDict/WikDict, Wiktionary (via kaikki.org) and pymorphy3. CC BY-SA 3.0.
 
 **Русский:** Словари StarDict «русский–испанский» и толковый русский (по Викисловарю) для электронных книг: находят словоформы и слова с ударением, дают МФА и видовые пары глаголов. Распакуйте в папку `dicts`. Лицензия CC BY-SA 3.0.
