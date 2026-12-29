@@ -23,7 +23,8 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - **Ejemplos** de [Tatoeba](https://tatoeba.org) (frases de hablantes nativos), uno por acepción y hasta 4 por artículo: *лук — Лук без стрел — бесполезная вещь. — Un arco es inútil sin las flechas.*
 - **Sinónimos y antónimos** rusos con su traducción: *Sin.: тусклый (tenue), неяркий (apagado) · Ant.: яркий (brillante)*.
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
-- Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*, con Argos Translate) junto al inglés original.
+- Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; las que coinciden con la traducción automática directa ruso→español van primero, con ✓. Si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*) junto al inglés original.
+- Traducción automática sin conexión: Opus-MT (Helsinki-NLP, Apache 2.0), directa ruso↔español, y Argos Translate (MIT), ruso→inglés→español. Para las definiciones rusas se usan las dos y se elige la que, traducida de vuelta al ruso, más se parece al original.
 
 ### Español → ruso
 
