@@ -24,7 +24,7 @@ Diccionarios en formato **StarDict**, probados en **Onyx Boox** (NeoReader). Deb
 - **Sinónimos y antónimos** rusos con su traducción: *Sin.: тусклый (tenue), неяркий (apagado) · Ant.: яркий (brillante)*.
 - Reflexivos (-ся), palabras **antiguas o poéticas** (вран → ворон) y adjetivos numéricos (семнадцатилетний → *de diecisiete años*).
 - Traducciones marcadas *"vía inglés"* cuando no hay traducción directa; las que coinciden con la traducción automática directa ruso→español van primero, con ✓. Si solo existe una definición en inglés, se muestra traducida automáticamente (*trad. automática*) junto al inglés original.
-- Traducción automática sin conexión: Opus-MT (Helsinki-NLP, Apache 2.0), directa ruso↔español, y Argos Translate (MIT), ruso→inglés→español. Para las definiciones rusas se usan las dos y se elige la que, traducida de vuelta al ruso, más se parece al original.
+- Traducción automática sin conexión: Opus-MT y Opus-MT tc-big (Helsinki-NLP, Apache 2.0 y CC BY 4.0), directa ruso↔español; Index-Translate-2B (IndexTeam/Bilibili, Apache 2.0) para las definiciones difíciles; y Argos Translate (MIT), ruso→inglés→español. Para las definiciones rusas se usan varias y se elige la que, traducida de vuelta al ruso, más se parece al original.
 
 ### Español → ruso
 
